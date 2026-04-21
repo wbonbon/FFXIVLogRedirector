@@ -1,0 +1,15 @@
+{
+  "Author": "Yosio",
+  "Name": "ChatLog Redirector",
+  "Punchline": "Redirects FFXIV character chat logs to NUL to prevent OneDrive sync issues.",
+  "Description": "A lightweight plugin that hooks CreateFileW and redirects FFXIV_CHR*/log/00000*.log to the NUL device.",
+  "InternalName": "LogRedirectorPlugin",
+  "AssemblyVersion": "1.0.0.0",
+  "RepoUrl": "https://github.com/goatcorp/SamplePlugin",
+  "Tags": [ "utility", "system", "logs", "onedrive" ],
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 17,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "LoadBehavior": 0
+}
